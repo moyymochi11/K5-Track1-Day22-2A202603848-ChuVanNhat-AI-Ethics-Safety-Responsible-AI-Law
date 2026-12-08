@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 1 (lớp H201)
+- Thành viên và ngành: Phạm Minh Tâm — Y tế / symptom checker / health assistant; Chu Văn Nhật — Giáo dục / AI tutor
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,14 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Y tế / symptom checker / health assistant (Phạm Minh Tâm) | **Cao.** AI có thể bỏ sót bệnh nặng, ảnh hưởng trực tiếp tới sức khỏe và tính mạng; sai một lần khó sửa lại. Chatbot và symptom checker trả lời thẳng cho người dùng, không qua bác sĩ. QĐ 33/2026 xếp y tế vào lĩnh vực có AI rủi ro cao. | **Injury** (tổn hại thể chất, ở mức nguy cơ): Epic Sepsis Model bỏ sót 67% ca sepsis, nên bệnh nhân có nguy cơ được điều trị muộn. | **Model (có căn cứ):** bài kết luận ESM phân biệt và hiệu chỉnh kém, AUC 0,63.<br>**UX (giả thuyết):** cảnh báo cho 18% số lượt nhập viện, gây alert fatigue. | **Cao.** Bác sĩ duyệt gợi ý của AI **trước khi** kết luận với bệnh nhân và có quyền gạt kết quả AI; lễ tân xác nhận lịch khám do AI đặt; chatbot phải chuyển sang nhân viên y tế khi người dùng mô tả triệu chứng nguy hiểm. |
+| Giáo dục / AI tutor (Chu Văn Nhật) | **Cao.** AI tác động trực tiếp tới điểm số, kỷ luật học thuật, tốt nghiệp và cơ hội xét tuyển đại học; người học thường không biết tiêu chí thuật toán để khiếu nại. QĐ 33/2026 xếp giáo dục vào lĩnh vực có AI rủi ro cao. | **Opportunity loss · Dignity loss** (ở mức nguy cơ trong thực nghiệm): 7 công cụ phát hiện văn bản AI (GPT detectors) báo nhầm trung bình 61,3% bài luận TOEFL của người học tiếng Anh không phải bản xứ là do AI viết, gây nguy cơ bị cáo buộc gian lận oan và tổn hại uy tín. | **Model (có căn cứ một phần):** bài nghiên cứu chỉ ra các bài TOEFL bị báo nhầm có chỉ số perplexity thấp hơn.<br>**UX và Safety system (giả thuyết):** thiếu cảnh báo độ tin cậy thấp với người không nói tiếng Anh bản xứ và không bắt buộc bước rà soát của con người. | **Cao.** Giáo viên/giảng viên hoặc hội đồng học thuật duyệt bài làm và lịch sử soạn thảo **trước khi** chốt điểm hoặc ra quyết định kỷ luật gian lận, có thực quyền bác bỏ kết quả AI kèm lý do. |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả hai ngành đều ở mức **Cao** (và cùng thuộc danh mục lĩnh vực rủi ro cao theo QĐ 33/2026), nhưng **Y tế / symptom checker / health assistant** high stakes hơn vì sai sót của AI chạm trực tiếp tới sức khỏe và tính mạng bệnh nhân — sai một lần rất khó sửa lại ngay; trong khi ở **Giáo dục**, tác hại chủ yếu là mất cơ hội học tập và tổn hại danh dự (vẫn nghiêm trọng nhưng thường còn cơ hội phúc khảo/khiếu nại). | Epic Sepsis Model (Phạm Minh Tâm — Y tế / symptom checker / health assistant); Nghiên cứu Stanford về 7 công cụ phát hiện văn bản AI (Chu Văn Nhật — Giáo dục / AI tutor) |
+| Harm nào hay lặp lại? | Dù harm lens khác nhau giữa hai ngành (**Injury** ở Y tế và **Opportunity loss · Dignity loss** ở Giáo dục), điểm lặp lại chung là **tác hại từ phân loại sai (bỏ sót ca bệnh hoặc báo nhầm gian lận) rơi trực tiếp lên người không vận hành hệ thống** (bệnh nhân và người học tiếng Anh không phải bản xứ). | Epic Sepsis Model — bỏ sót 67% ca sepsis (Phạm Minh Tâm — Y tế); Nghiên cứu Stanford về 7 công cụ phát hiện văn bản AI — báo nhầm 61,3% bài TOEFL (Chu Văn Nhật — Giáo dục) |
+| Layer nào hay bắt đầu lỗi? | **Có căn cứ:** lớp **Model** là điểm khởi phát chung ở cả 2 ngành (hiệu chỉnh và phân biệt kém với AUC 0,63 ở Y tế; dựa vào độ bất ngờ ngôn ngữ perplexity gây thiên lệch ở Giáo dục). **Giả thuyết:** lớp **Giao diện (UX)** (cảnh báo 18% lượt nhập viện gây alert fatigue ở Y tế; thiếu cảnh báo độ tin cậy thấp ở Giáo dục) và **Safety system** (thiếu cơ chế bắt buộc chuyển người) khuếch đại thêm lỗi từ model. | Epic Sepsis Model (Phạm Minh Tâm — Y tế); Nghiên cứu Stanford về 7 công cụ phát hiện văn bản AI (Chu Văn Nhật — Giáo dục) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Y tế / symptom checker / health assistant** cần human-in-the-loop và guardrail chặt hơn về **tốc độ phản ứng và cơ chế bắt buộc chuyển sang chuyên gia y tế**, vì bỏ sót bệnh nặng đe dọa trực tiếp tính mạng và khó khắc phục hậu quả. **Giáo dục** cũng cần human review bắt buộc trước khi chốt điểm hoặc kỷ luật học thuật, kèm guardrail chống phụ thuộc điểm báo AI để tránh oan sai cho người học. | Epic Sepsis Model (Phạm Minh Tâm — Y tế); Nghiên cứu Stanford về 7 công cụ phát hiện văn bản AI và Thuật toán chuẩn hóa điểm A-level của Ofqual (Chu Văn Nhật — Giáo dục) |
