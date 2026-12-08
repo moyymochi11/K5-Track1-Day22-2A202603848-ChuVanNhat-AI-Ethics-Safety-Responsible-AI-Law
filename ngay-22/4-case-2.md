@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Thuật toán chuẩn hóa điểm thi A-level của Ofqual tại Anh (2020)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | **Ofqual** (Office of Qualifications and Examinations Regulation — Cơ quan quản lý kỳ thi của Anh) · **mô hình thống kê / thuật toán chuẩn hóa điểm thi A-level mùa hè 2020** |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố kết quả ngày 13/08/2020 · Anh (England) · kỳ thi A-level trực tiếp bị hủy do đại dịch COVID-19 khiến trường học đóng cửa từ tháng 3/2020, nên cơ quan khảo thí dùng thuật toán điều chỉnh điểm dự kiến do giáo viên gửi lên |
+| 3. AI được dùng để làm gì | Tính toán và chuẩn hóa (moderate/standardise) điểm đánh giá dự kiến của giáo viên thành điểm thi A-level chính thức để xét tốt nghiệp và tuyển sinh đại học |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Sự kiện đã xảy ra:** Thuật toán của Ofqual đã hạ điểm gần 40% bài đánh giá của giáo viên trên toàn nước Anh. Lãnh đạo nhiều trường trung học (ASCL) phản ánh điểm số bị kéo xuống một cách "bất công và khó hiểu", còn Bộ trưởng Giáo dục Anh Gavin Williamson thừa nhận tồn tại nguy cơ học sinh rất xuất sắc ở các trường có thành tích lịch sử thấp không nhận được mức điểm xứng đáng |
+| 5. Số liệu có nguồn | **39,1%** trong tổng số **700.000** đánh giá của giáo viên tại Anh bị hạ xuống ít nhất 1 bậc điểm trong quá trình chuẩn hóa `[1]` <br> **3,5%** đánh giá bị hạ từ 2 bậc điểm trở lên `[1]` <br> Chỉ **2,2%** đánh giá được nâng điểm và **0,06%** được nâng từ 2 bậc điểm trở lên `[1]` |
+| 6. Nguồn | `[1]` Richard Adams, Sally Weale & Caelainn Barr · "A-level results: almost 40% of teacher assessments in England downgraded" · The Guardian · 13/08/2020 · https://www.theguardian.com/education/2020/aug/13/almost-40-of-english-students-have-a-level-results-downgraded |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (từ nguồn `[1]`): số liệu của Ofqual cho thấy 39,1% trong 700.000 đánh giá của giáo viên tại Anh bị hạ ít nhất 1 bậc điểm (3,5% bị hạ từ 2 bậc trở lên), chỉ 2,2% được nâng điểm; Hiệp hội lãnh đạo trường học (ASCL) báo cáo phản hồi tiêu cực về sự bất công và Bộ trưởng Giáo dục thừa nhận nguy cơ bất lợi với học sinh xuất sắc ở trường thành tích thấp. <br> **Nhận định của tôi:** việc áp dụng một mô hình chuẩn hóa tự động ở quy mô toàn quốc mà không có cơ chế rà soát ngoại lệ trước khi công bố điểm đã biến dữ liệu lịch sử của nhà trường thành yếu tố kìm hãm năng lực cá nhân của học sinh. <br> **Chưa có bằng chứng:** nguồn `[1]` mô tả đây là mô hình thống kê/thuật toán (statistical model / algorithm), không nói hệ thống có sử dụng machine learning hay không; nguồn `[1]` cũng chưa nêu chính xác số lượng học sinh bị mất suất vào đại học nguyện vọng 1 ngay trong ngày 13/08/2020. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khoảnh khắc thuật toán chuẩn hóa của Ofqual tự động hạ bậc điểm đánh giá của giáo viên và xuất thành điểm A-level chính thức **trước khi** có bước kiểm tra các trường hợp ngoại lệ (học sinh xuất sắc tại trường có thành tích lịch sử thấp) |
+| 2. Stakeholder bị ảnh hưởng | Học sinh dự xét A-level tại Anh (người chịu quyết định trực tiếp nhưng không vận hành hệ thống); phụ huynh (người không dùng hệ thống); giáo viên và hiệu trưởng các trường trung học/cao đẳng sixth-form; các trường đại học xét tuyển; cơ quan khảo thí Ofqual và Bộ Giáo dục Anh |
+| 3. Failure mode | **Thiên lệch (bias / fairness)** — có căn cứ: nguồn `[1]` dẫn lời Bộ trưởng Giáo dục Anh thừa nhận mô hình tạo nguy cơ bất lợi cho học sinh xuất sắc theo học tại trường có thành tích lịch sử thấp, và nhiều hiệu trưởng phản ánh kết quả bị hạ bất công. <br> **Không chuyển người (escalation failure)** — có căn cứ: nguồn `[1]` cho thấy điểm bị hạ hàng loạt rồi mới yêu cầu hội đồng thi liên hệ trường học để kháng cáo các ca ngoại lệ (outliers), thay vì chuyển người rà soát trước khi công bố. |
+| 4. Layer bắt đầu lỗi | **Model (mô hình thống kê chuẩn hóa)** — có căn cứ từ `[1]` mô tả mô hình chuẩn hóa kéo điểm xuống theo cách gây biến động mạnh ở cấp trường và cá nhân. **Safety system (thiếu cơ chế phát hiện và chuyển người xử lý ngoại lệ trước khi công bố)** — **Giả thuyết** dựa trên chi tiết nguồn `[1]` nêu Bộ trưởng Giáo dục phải yêu cầu các hội đồng thi sau khi công bố điểm mới chủ động liên hệ trường học về các trường hợp ngoại lệ (outliers). Nguồn `[1]` không công bố mã nguồn hay tài liệu kỹ thuật đầy đủ của hệ thống. |
+| 5. Harm xảy ra là gì? | **Học sinh:** bị hạ từ 1 đến 2+ bậc điểm so với đánh giá của giáo viên *(đã xảy ra `[1]`)*, dẫn đến nguy cơ trượt nguyện vọng đại học mong muốn và chịu tổn thương tâm lý *(nguy cơ được cảnh báo trong `[1]`)*. <br> **Phụ huynh:** chịu lo lắng và phải theo đuổi quy trình khiếu nại điểm thi cho con *(nguy cơ)*. <br> **Giáo viên và hiệu trưởng:** kết quả đánh giá bị phủ nhận trên diện rộng, nhiều trường ghi nhận kết quả tệ nhất lịch sử trường *(đã xảy ra `[1]`)* và chịu áp lực xử lý khiếu nại *(nguy cơ)*. <br> **Các trường đại học xét tuyển:** nhận dữ liệu điểm đầu vào bị lệch và đối mặt áp lực xử lý hồ sơ khiếu nại/điều chỉnh chỉ tiêu tuyển sinh *(nguy cơ)*. <br> **Ofqual và Bộ Giáo dục Anh:** giảm sút nghiêm trọng niềm tin công chúng và chịu áp lực xã hội/chính trị *(đã xảy ra `[1]`)*. |
+| 6. Harm lens | Opportunity loss · Dignity loss |
+| 7. Severity | **Cao:** Nguồn `[1]` ghi nhận điểm A-level bị hạ 1 đến 2+ bậc so với đánh giá của giáo viên, Hiệp hội ASCL cảnh báo "tác động bất lợi nghiêm trọng lên học sinh" và Bộ trưởng Giáo dục thừa nhận nguy cơ học sinh giỏi không đạt được điểm cần thiết cho mục tiêu học tập. |
+| 8. Scale | **Rộng (cấp quốc gia tại Anh):** Theo số liệu chính thức của Ofqual trong nguồn `[1]`, **39,1%** trong tổng số **700.000** đánh giá của giáo viên tại Anh bị hạ ít nhất 1 bậc điểm, trong đó **3,5%** bị hạ từ 2 bậc trở lên. |
+| 9. Probability | **39,1% trên tập đánh giá năm 2020:** Nguồn `[1]` cho thấy trong kỳ xét điểm A-level 2020 tại Anh, tỷ lệ bài đánh giá bị hạ từ 1 bậc điểm trở lên là **39,1%** (so với chỉ **2,2%** được nâng điểm). |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity**, **Scale** và **Probability** đều có số liệu và trích dẫn trực tiếp từ số liệu Ofqual công bố trong nguồn `[1]` (39,1% trên 700.000 đánh giá bị hạ điểm; 3,5% hạ từ 2 bậc trở lên). **Frequency** ghi `Chưa đủ dữ liệu để đánh giá` vì nguồn `[1]` chỉ phản ánh một kỳ thi duy nhất là A-level mùa hè 2020 trong bối cảnh COVID-19, không có dữ liệu tần suất lặp lại qua nhiều năm. |
